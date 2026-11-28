@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- Lloc web: Patrimoni de la Humanitat a Espanya · Autora: Carolina Navarro López -->
+<html lang="ca">
+<head>
+  <!-- Metadades: joc de caràcters, adaptació a mòbils i descripció per als cercadors -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Enllaços a webs oficials i vídeo introductori sobre el Patrimoni de la Humanitat a Espanya.">
+  <meta name="author" content="Carolina Navarro López">
+  <!-- Títol relacionat amb el contingut de la pàgina -->
+  <title>Recursos · Patrimoni de la Humanitat a Espanya</title>
+  <!-- Favicon (icona d'un monument clàssic) -->
+  <link rel="icon" type="image/png" href="imatges/favicon.png">
+  <!-- Full d'estil extern compartit per totes les pàgines -->
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <!-- Capçalera comuna amb el títol del lloc i la navegació -->
+  <header>
+    <p class="logo">Patrimoni de la Humanitat a Espanya</p>
+    <!-- Navegació consistent: les 4 pàgines; aria-current marca la pàgina activa -->
+    <nav aria-label="Navegació principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="culturals.html">Béns culturals</a></li>
+        <li><a href="naturals.html">Béns naturals</a></li>
+        <li><a href="recursos.html" aria-current="page">Recursos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contingut principal de la pàgina -->
+  <main>
+    <section>
+      <h1>Recursos i enllaços</h1>
+
+      <!-- Llista d'enllaços externs (s'obren en una pestanya nova) -->
+      <article>
+        <h2>Webs per ampliar informació</h2>
+        <ul class="enllacos">
+          <li><a href="https://www.unesco.org" target="_blank" rel="noopener">Web oficial de la UNESCO</a></li>
+          <li><a href="https://www.patrimoni.cat" target="_blank" rel="noopener">Web patrimoni.cat</a></li>
+          <li><a href="https://www.cultura.gob.es" target="_blank" rel="noopener">Ministeri de Cultura</a></li>
+        </ul>
+      </article>
+
+      <!-- Vídeo embegut amb controls i text alternatiu -->
+      <article>
+        <h2>Vídeo introductori</h2>
+        <video controls width="640" preload="metadata">
+          <source src="videos/patrimoni.mp4" type="video/mp4">
+          El teu navegador no pot reproduir el vídeo. Pots <a href="videos/patrimoni.mp4">descarregar-lo aquí</a>.
+        </video>
+      </article>
+    </section>
+  </main>
+
+  <!-- Peu de pàgina comú -->
+  <footer>
+    <p>Treball de Llenguatges de marques · Carolina Navarro López · 2026</p>
+    <p>Dades: selecció de béns inscrits a la Llista del Patrimoni Mundial de la UNESCO.</p>
+  </footer>
+
+</body>
+</html>

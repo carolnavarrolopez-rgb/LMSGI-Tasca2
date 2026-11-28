@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- Lloc web: Patrimoni de la Humanitat a Espanya · Autora: Carolina Navarro López -->
+<html lang="ca">
+<head>
+  <!-- Metadades: joc de caràcters, adaptació a mòbils i descripció per als cercadors -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Taula amb una selecció de béns culturals espanyols declarats Patrimoni de la Humanitat i el seu any de declaració.">
+  <meta name="author" content="Carolina Navarro López">
+  <!-- Títol relacionat amb el contingut de la pàgina -->
+  <title>Béns culturals · Patrimoni de la Humanitat a Espanya</title>
+  <!-- Favicon (icona d'un monument clàssic) -->
+  <link rel="icon" type="image/png" href="imatges/favicon.png">
+  <!-- Full d'estil extern compartit per totes les pàgines -->
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+
+  <!-- Capçalera comuna amb el títol del lloc i la navegació -->
+  <header>
+    <p class="logo">Patrimoni de la Humanitat a Espanya</p>
+    <!-- Navegació consistent: les 4 pàgines; aria-current marca la pàgina activa -->
+    <nav aria-label="Navegació principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="culturals.html" aria-current="page">Béns culturals</a></li>
+        <li><a href="naturals.html">Béns naturals</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contingut principal de la pàgina -->
+  <main>
+    <section>
+      <h1>Béns culturals</h1>
+      <p>Selecció de béns culturals espanyols inscrits (o candidats) a la Llista del Patrimoni Mundial.</p>
+
+      <!-- Taula de béns culturals amb caption, thead, tbody i tfoot -->
+      <table>
+        <caption>Selecció de béns culturals i any de declaració</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nom</th>
+            <th scope="col">Comunitat</th>
+            <th scope="col">Any de declaració</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Coves d'Altamira</td>
+            <td>Cantàbria</td>
+            <td>1985</td>
+          </tr>
+          <tr>
+            <td>Alhambra de Granada</td>
+            <td>Andalusia</td>
+            <td>1984</td>
+          </tr>
+          <tr>
+            <td>Camí de Santiago</td>
+            <td>Galícia</td>
+            <td>1993</td>
+          </tr>
+          <tr>
+            <td>Barri Gòtic</td>
+            <td>Catalunya</td>
+            <td>1984</td>
+          </tr>
+          <tr>
+            <td>Llotja de la Seda</td>
+            <td>País Valencià</td>
+            <td>1996</td>
+          </tr>
+          <tr>
+            <td>Ruta de la Plata</td>
+            <td>Diverses CCAA</td>
+            <td>Pendent</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Total: 6 béns (5 declarats i 1 pendent de declaració)</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </main>
+
+  <!-- Peu de pàgina comú -->
+  <footer>
+    <p>Treball de Llenguatges de marques · Carolina Navarro López · 2026</p>
+    <p>Dades: selecció de béns inscrits a la Llista del Patrimoni Mundial de la UNESCO.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+/* =========================================================
+   estil.css – Viatges per Catalunya (Exercici 2)
+   Autora: Carolina Navarro López
+   ========================================================= */
+
+/* ---------- 1. Reinici i estils generals ---------- */
+* {
+  box-sizing: border-box;            /* l'amplada inclou padding i vora */
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #f7f9fa;
+
+  /* Layout principal amb Flexbox: com que no es pot modificar l'HTML,
+     el body fa de contenidor flex. Amb flex-wrap, header i footer
+     ocupen tota la fila (100%) i main + aside queden en una mateixa fila. */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* ---------- 2. Capçalera ---------- */
+header {
+  width: 100%;
+  background-color: #2c3e50;         /* fons fosc */
+  color: #ffffff;                    /* text blanc */
+  padding: 1rem 2rem;
+
+  /* Flexbox per separar títol (esquerra) i navegació (dreta) */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+/* ---------- 3. Navegació horitzontal ---------- */
+nav ul {
+  list-style: none;                  /* sense punts */
+  margin: 0;
+  padding: 0;
+  display: flex;                     /* elements en fila */
+  gap: 1.5rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+/* Efecte hover: canvi de color i subratllat verd */
+nav a:hover,
+nav a:focus {
+  color: #2ecc71;
+  border-bottom-color: #2ecc71;
+}
+
+/* ---------- 4. Contingut principal (70%) ---------- */
+main {
+  width: 70%;
+  padding: 1.5rem 2rem;
+}
+
+/* Targetes dels articles */
+article {
+  background-color: #ffffff;                    /* fons blanc */
+  border-left: 4px solid #27ae60;               /* vora esquerra verda de 4 px */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);    /* ombra suau */
+  border-radius: 4px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+article h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+/* ---------- 5. Barra lateral (28%) ---------- */
+aside {
+  width: 28%;
+  background-color: #ecf0f1;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;                  /* entre main (70%) i aside (28%) queda un 2% de separació */
+  border-radius: 4px 0 0 4px;
+}
+
+aside h2 {
+  margin-top: 0;
+  color: #1e8449;                    /* títol en verd fosc */
+}
+
+aside ul {
+  padding-left: 1.2rem;
+}
+
+/* Punts de la llista en color verd */
+aside li::marker {
+  color: #27ae60;
+}
+
+/* ---------- 6. Peu de pàgina ---------- */
+footer {
+  width: 100%;
+  background-color: #2c3e50;
+  color: #bdc3c7;                    /* text gris clar */
+  text-align: center;                /* centrat */
+  padding: 1rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* ---------- 7. Adaptació a pantalles petites ---------- */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  main,
+  aside {
+    width: 100%;
+    margin: 0;
+    padding: 1rem;
+  }
+}

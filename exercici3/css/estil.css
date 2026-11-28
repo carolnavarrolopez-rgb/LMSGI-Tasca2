@@ -1,0 +1,236 @@
+/* =========================================================
+   estil.css – Patrimoni de la Humanitat a Espanya (Exercici 3)
+   Full d'estil únic compartit per les 4 pàgines del lloc.
+   Autora: Carolina Navarro López
+   ========================================================= */
+
+/* ---------- 1. Variables de color ---------- */
+:root {
+  --blau: #1f4f8c;          /* color principal (to UNESCO) */
+  --blau-fosc: #163a66;
+  --daurat: #c9a227;        /* color d'accent */
+  --fons: #f5f3ee;          /* fons càlid tipus pergamí */
+  --text: #2b2b2b;
+}
+
+/* ---------- 2. Estils generals ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--fons);
+  /* El peu queda sempre a baix encara que la pàgina tingui poc contingut */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2 {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--blau-fosc);
+}
+
+a {
+  color: var(--blau);
+}
+
+/* ---------- 3. Capçalera i navegació ---------- */
+header {
+  background-color: var(--blau);
+  color: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;                       /* títol a l'esquerra, menú a la dreta */
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-bottom: 4px solid var(--daurat);
+}
+
+.logo {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Segoe UI", Arial, sans-serif;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+/* Efecte en passar el ratolí o amb el teclat */
+nav a:hover,
+nav a:focus {
+  background-color: var(--blau-fosc);
+}
+
+/* Pàgina activa: es detecta amb l'atribut aria-current="page" */
+nav a[aria-current="page"] {
+  background-color: var(--daurat);
+  color: var(--blau-fosc);
+  font-weight: bold;
+}
+
+/* ---------- 4. Contingut principal ---------- */
+main {
+  flex: 1;                             /* ocupa l'espai sobrant */
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem 2rem;
+}
+
+article,
+.intro {
+  background-color: #ffffff;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- 5. Cita (index.html) ---------- */
+blockquote {
+  margin: 1rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 5px solid var(--daurat);
+  background-color: #fbf7e9;
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+blockquote p {
+  margin: 0;
+}
+
+.font {
+  text-align: right;
+  font-weight: bold;
+  color: var(--blau);
+}
+
+/* ---------- 6. Taula (culturals.html) ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+caption {
+  font-weight: bold;
+  padding: 0.5rem;
+  color: var(--blau-fosc);
+}
+
+th,
+td {
+  padding: 0.6rem 0.8rem;
+  border-bottom: 1px solid #dddddd;
+  text-align: left;
+}
+
+thead th {
+  background-color: var(--blau);
+  color: #ffffff;
+}
+
+/* Files alternes per facilitar la lectura */
+tbody tr:nth-child(even) {
+  background-color: #f2f5fa;
+}
+
+tfoot td {
+  font-style: italic;
+  background-color: #fbf7e9;
+}
+
+/* ---------- 7. Llista i imatge (naturals.html) ---------- */
+dl {
+  background-color: #ffffff;
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+}
+
+dt {
+  font-weight: bold;
+  color: var(--blau-fosc);
+  margin-top: 0.5rem;
+}
+
+dd {
+  margin-left: 1.5rem;
+}
+
+figure {
+  margin: 1.5rem 0;
+}
+
+/* Imatges i vídeos adaptables: mai més amples que el contenidor */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+figcaption {
+  text-align: center;
+  font-style: italic;
+  margin-top: 0.4rem;
+}
+
+/* ---------- 8. Enllaços externs (recursos.html) ---------- */
+.enllacos li {
+  margin-bottom: 0.4rem;
+}
+
+.enllacos a:hover {
+  color: var(--daurat);
+}
+
+/* ---------- 9. Peu de pàgina ---------- */
+footer {
+  background-color: var(--blau-fosc);
+  color: #dfe6ee;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 0.2rem 0;
+}
+
+/* ---------- 10. Pantalles petites ---------- */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}

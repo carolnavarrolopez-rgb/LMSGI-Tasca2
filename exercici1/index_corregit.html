@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- Error 1 corregit: s'afegeix l'atribut lang per indicar l'idioma del document -->
+<html lang="ca">
+<head>
+  <!-- Error 2 corregit: faltava el joc de caràcters (ha d'anar el primer dins del head) -->
+  <meta charset="UTF-8">
+  <!-- Error 3 corregit: viewport complet, amb initial-scale -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Error 4 corregit: faltava la metadada description (SEO) -->
+  <meta name="description" content="Receptes de cuina casolana i tradicional: ingredients i passos per preparar una paella.">
+  <!-- Error 5 corregit: l'etiqueta title no estava tancada -->
+  <title>Receptes de cuina</title>
+</head>
+<body>
+
+  <!-- Capçalera de la pàgina -->
+  <header>
+    <h1>Les millors receptes</h1>
+    <!-- Error 6 corregit: només hi ha d'haver un h1; el subtítol passa a ser un paràgraf -->
+    <p>Cuina casolana i tradició</p>
+  </header>
+
+  <!-- Millora semàntica: el contingut principal s'agrupa dins de main -->
+  <main>
+
+    <!-- Llista d'ingredients -->
+    <section>
+      <h2>Ingredients de la paella</h2>
+      <ul>
+        <!-- Error 7 corregit: l'element li no estava tancat -->
+        <li>Arròs</li>
+        <li>Pollastre</li>
+        <li>Tomàquet</li>
+      </ul>
+    </section>
+
+    <!-- Imatge amb el seu peu -->
+    <figure>
+      <!-- Error 8 corregit: la imatge no tenia l'atribut alt (obligatori) -->
+      <img src="imatges/paella.jpg" width="400" height="300" alt="Paella de pollastre acabada de fer, amb arròs groc, tomàquet i verdura">
+      <!-- Error 9 corregit: figcaption estava buit i sense tancar -->
+      <figcaption>Paella de pollastre tradicional.</figcaption>
+    </figure>
+
+    <!-- Passos de la recepta -->
+    <section>
+      <h2>Passos de preparació</h2>
+      <ol>
+        <!-- Error 10 corregit: l'etiqueta de tancament era </lI>, amb majúscula inconsistent -->
+        <li>Sofregir el pollastre.</li>
+        <li>Afegir el tomàquet.</li>
+        <li>Incorporar l'arròs i el brou.</li>
+      </ol>
+    </section>
+
+    <!-- Millora: valor de href entre cometes i rel="noopener" per seguretat amb target="_blank" -->
+    <p><a href="https://www.receptes.cat" target="_blank" rel="noopener">Més receptes</a></p>
+
+  </main>
+
+  <!-- Peu de pàgina -->
+  <footer>
+    <!-- Error 11 corregit: el paràgraf es tancava amb <p> en lloc de </p> -->
+    <p>Autora: Maria García · 2025</p>
+  </footer>
+
+<!-- Error 12 corregit: faltava l'etiqueta de tancament </body> -->
+</body>
+</html>
